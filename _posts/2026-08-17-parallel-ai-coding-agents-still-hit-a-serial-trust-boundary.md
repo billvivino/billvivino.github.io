@@ -54,7 +54,7 @@ og_image: "/assets/optimized/parallel-ai-coding-agents-serial-trust-boundary.web
   <source srcset="/assets/optimized/parallel-ai-coding-agents-serial-trust-boundary.avif" type="image/avif" />
   <source srcset="/assets/optimized/parallel-ai-coding-agents-serial-trust-boundary.webp" type="image/webp" />
   <img
-    src="/assets/images/parallel-ai-coding-agents-serial-trust-boundary.png"
+    src="/assets/optimized/parallel-ai-coding-agents-serial-trust-boundary.webp"
     alt="Parallel AI coding, testing, security, and architecture workstreams converging at one human-controlled production acceptance gate"
     width="420"
     height="280"

@@ -54,7 +54,7 @@ og_image: "/assets/optimized/domain-experts-engineers-ai-software.webp"
   <source srcset="/assets/optimized/domain-experts-engineers-ai-software.avif" type="image/avif" />
   <source srcset="/assets/optimized/domain-experts-engineers-ai-software.webp" type="image/webp" />
   <img
-    src="/assets/images/domain-experts-engineers-ai-software.png"
+    src="/assets/optimized/domain-experts-engineers-ai-software.webp"
     alt="An accountant and a senior software engineer combining domain and technical expertise through an AI translation layer to build one resilient software system"
     width="420"
     height="280"
