@@ -33,12 +33,8 @@ description: "Insights, software lessons, and real project breakdowns from Bill 
         <div class="blog-card-surface h-100 p-3 bg-white rounded border">
           {% if post.og_image %}
             {% assign image_name = post.og_image | split: "/" | last | split: "." | first %}
-            {% assign avif_path = "/assets/optimized/" | append: image_name | append: ".avif" %}
-            {% assign avif_asset = site.static_files | where: "path", avif_path | first %}
             <picture>
-              {% if avif_asset %}
-              <source srcset="{{ avif_path }}" type="image/avif">
-              {% endif %}
+              <source srcset="/assets/optimized/{{ image_name }}.avif" type="image/avif">
               <source srcset="/assets/optimized/{{ image_name }}.webp" type="image/webp">
               <img
                 src="/assets/optimized/{{ image_name }}.webp"
