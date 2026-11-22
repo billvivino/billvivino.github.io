@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Firebase Cost Calculator 2026: Spark vs. Blaze Pricing"
-description: "Estimate monthly Firebase costs for Firestore reads and writes, Realtime Database, Cloud Functions, storage, and Android app usage. Compare Spark and Blaze with transparent assumptions."
+title: "Firebase Cost Calculator for Android | Spark vs. Blaze (2026)"
+description: "Compare Spark and Blaze for an Android app. Estimate monthly Firestore and Realtime Database costs and first-generation Cloud Functions invocation fees from daily usage."
 canonical: "https://billvivinotechnology.com/kotlin-firebase-cost-calculator.html"
 og_image: "/assets/optimized/firebase-costs-2026.webp"
-last_modified_at: 2026-08-20
+last_modified_at: 2026-11-22
 seo_cluster: mobile-systems
 seo_service_path: false
 breadcrumbs:
@@ -12,7 +12,7 @@ breadcrumbs:
     url: "https://billvivinotechnology.com/"
   - name: "Software Decision Toolbox"
     url: "https://billvivinotechnology.com/toolbox.html"
-  - name: "Firebase Cost Calculator 2026"
+  - name: "Firebase Cost Calculator for Android"
     url: "https://billvivinotechnology.com/kotlin-firebase-cost-calculator.html"
 ---
 
@@ -24,9 +24,9 @@ breadcrumbs:
       "@type": "WebPage",
       "@id": "https://billvivinotechnology.com/kotlin-firebase-cost-calculator.html#webpage",
       "url": "https://billvivinotechnology.com/kotlin-firebase-cost-calculator.html",
-      "name": "Firebase Cost Calculator 2026: Spark vs. Blaze Pricing",
-      "description": "Estimate monthly Firebase costs for Firestore reads and writes, Realtime Database, Cloud Functions, storage, and Android app usage with transparent 2026 assumptions.",
-      "dateModified": "2026-08-20",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "dateModified": "{{ page.last_modified_at | date: '%Y-%m-%d' }}",
       "author": {
         "@type": "Person",
         "name": "Bill Vivino",
@@ -136,16 +136,16 @@ breadcrumbs:
       <div class="col-lg-8">
         <div class="firebase-guide-kicker mb-2">Independent Firebase planning tool</div>
         <h1 class="display-5 fw-bold mb-3">
-          Firebase Cost Calculator for 2026: Spark vs. Blaze
+          Firebase Cost Calculator for Android
         </h1>
         <p class="lead mb-2">
-          Estimate monthly Firestore, Realtime Database, Cloud Functions, and storage
-          costs from an Android or Kotlin app workload, then compare Spark and Blaze.
+          Compare Spark and Blaze using your app’s daily active users and usage per user.
+          Estimate monthly Firestore and Realtime Database costs, plus fees for
+          first-generation Cloud Functions invocations.
         </p>
         <p class="firebase-guide-muted mb-0">
-          Kotlin does not carry a Firebase pricing premium. Reads, writes, listeners,
-          functions, stored data, downloads, authentication methods, and region determine
-          the bill.
+          The Cloud Storage option checks whether your app needs Blaze. The estimate
+          excludes bucket charges and function compute time.
         </p>
       </div>
       <div class="col-lg-4">
