@@ -73,7 +73,7 @@
 <section class="border rounded-3 bg-light p-4 mt-5" aria-label="Related technical guidance and services" data-seo-cluster="{{ article_cluster }}">
   <p class="text-uppercase fw-semibold text-muted small mb-2">{{ article_cluster_label }}</p>
   <h2 class="h4">Apply This to Your Project</h2>
-  <p>{{ article_service_text }}</p>
+  <p>{{ page.article_service.text | default: article_service_text | escape }}</p>
   <div class="d-flex flex-wrap gap-2">
     {% unless page.url == article_pillar_url %}
       <a
@@ -86,12 +86,12 @@
       </a>
     {% endunless %}
     <a
-      href="{{ article_service_url }}"
+      href="{{ page.article_service.url | default: article_service_url | escape }}"
       class="btn btn-primary"
       data-seo-cta="article_to_service"
       data-seo-cluster="{{ article_cluster }}"
     >
-      {{ article_service_label }}
+      {{ page.article_service.label | default: article_service_label | escape }}
     </a>
   </div>
 </section>
