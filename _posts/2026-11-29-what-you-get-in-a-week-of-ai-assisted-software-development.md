@@ -9,6 +9,59 @@ og_image: "/assets/optimized/ai-coding-agents-change-software-development.webp"
 show_article_service_path: false
 ---
 
+<style>
+  .tldr-box {
+    background: #fff7d6;
+    border-left: 4px solid #f4c542;
+    padding: 16px 20px;
+    border-radius: 6px;
+    margin: 20px 0;
+  }
+
+  .blog-img-right {
+    max-width: 34%;
+    float: right;
+    margin: 0 0 20px 24px;
+    display: block;
+  }
+
+  .blog-img-right img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 8px;
+    height: auto;
+  }
+
+  @media (max-width: 768px) {
+    .blog-img-right {
+      max-width: 100%;
+      float: none;
+      margin: 20px 0;
+    }
+
+    .blog-img-right img {
+      max-width: 100%;
+    }
+  }
+</style>
+
+<div class="tldr-box">
+  <strong>TL;DR</strong><br />
+  With Dedicated Implementation, we agree on one active workstream. I direct the AI coding agents and personally review and test the work. Each week, you get a written update and a recorded walkthrough showing what moved forward, what I verified, and what comes next.
+</div>
+
+<picture class="blog-img-right">
+  <source srcset="/assets/optimized/ai-coding-agents-change-software-development.avif" type="image/avif" />
+  <source srcset="/assets/optimized/ai-coding-agents-change-software-development.webp" type="image/webp" />
+  <img
+    src="/assets/optimized/ai-coding-agents-change-software-development.webp"
+    alt="Illustration of a software developer directing AI coding agents through code review and build verification"
+    width="1731"
+    height="909"
+    decoding="async"
+  />
+</picture>
+
 You have a feature to build, a problem to fix, or an integration to finish. You want someone to take responsibility for moving that work forward, and you want to see where it stands each week. That’s what I offer through Dedicated Implementation, my weekly software development subscription.
 
 We agree on what to work on. I use AI coding agents to help with implementation, and I personally direct, review, and test the work. Each week, you get a written update and a recorded walkthrough. Together, they show you what moved forward, what I’ve verified, and what needs attention next.
