@@ -61,7 +61,7 @@ layout: default
     {{ content }}
   </article>
 
-  {% include article-service-path.html %}
+  {% unless page.show_article_service_path == false %}{% include article-service-path.html %}{% endunless %}
 
   <div class="mt-5">
     <a href="/blog.html" class="btn btn-outline-primary">← Back to Blog</a>
