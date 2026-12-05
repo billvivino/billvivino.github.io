@@ -58,7 +58,7 @@ Displaying a remote image in a mobile application looks like one of the simplest
   <source srcset="/assets/optimized/mobile-image-loading.avif" type="image/avif" />
   <source srcset="/assets/optimized/mobile-image-loading.webp" type="image/webp" />
   <img
-    src="/assets/images/mobile-image-loading.png"
+    src="/assets/optimized/mobile-image-loading.webp"
     alt="A generic social media Discover feed improving through staged image loading, ranking calculations, privacy checks, and cloud aggregation"
     width="420"
     height="280"

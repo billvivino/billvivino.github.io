@@ -62,7 +62,7 @@ description: "A merge-only topic graduation workflow is legitimate, but integrat
   <source srcset="/assets/optimized/git-branching-tests-one-thing-ships-another.avif" type="image/avif" />
   <source srcset="/assets/optimized/git-branching-tests-one-thing-ships-another.webp" type="image/webp" />
   <img
-    src="/assets/images/git-branching-tests-one-thing-ships-another.png"
+    src="/assets/optimized/git-branching-tests-one-thing-ships-another.webp"
     alt="A source-control graph splitting into a QA-approved integration artifact and a different main-based production artifact"
     width="420"
     height="224"
